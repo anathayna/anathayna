@@ -1,1 +1,3 @@
-<img src="https://github.com/anathayna/anathayna/blob/master/assets/readme.gif"/> 
+<p align="center">
+  <img src="./assets/hello.svg" width="100%"/>
+</p>
